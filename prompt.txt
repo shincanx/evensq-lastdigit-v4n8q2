@@ -1,0 +1,1 @@
+Build entry 3 for make.fun bounty "First-to-Pass Even-Square Sum" (slug u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c): a Python 3.13 program reading space-separated integers from stdin and printing the sum of squares of the even integers, exact for huge inputs, fast for hundreds of thousands of numbers, stdlib only, in a public GitHub repo with make.fun badges.
